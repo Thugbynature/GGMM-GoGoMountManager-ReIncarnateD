@@ -1,4 +1,4 @@
-package-as: AddonFolderName
+package-as: GoGoMount_Manager
 
 ignore:
   - .github
