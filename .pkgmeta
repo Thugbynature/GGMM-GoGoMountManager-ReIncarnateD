@@ -1,0 +1,6 @@
+package-as: AddonFolderName
+
+ignore:
+  - .github
+  - .gitignore
+  - README.md
