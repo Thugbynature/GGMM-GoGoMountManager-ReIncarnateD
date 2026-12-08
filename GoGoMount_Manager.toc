@@ -1,0 +1,38 @@
+## Interface: 120107
+## Title: |cffffd700[T.H.U.G.]|r |cff00ccff[GGMM] GoGoMount Manager|r |cffff9900Re:IncarnateD|r
+## Version: 2026.12.08
+## Notes: Companion plugin for GoGoMount — integrates Preferred/Excluded checkboxes, zone rules, profiles, and extra filters directly into the Mount Journal.
+## Notes-ruRU: Плагин для GoGoMount — добавляет галочки избранных/исключённых маунтов, зональные правила, профили и фильтры прямо в Журнал транспорта.
+## Author: The Notorious T.H.U.G. [R:ID] (Original: SLOKnightfall)
+## Category: [T.H.U.G.]
+## Group: GoGoMount
+## X-Curse-Project-ID: 1805011
+## Dependencies: GoGoMount
+## IconTexture: Interface\AddOns\GoGoMount_Manager\Media\icon
+## SavedVariables: GoGoMount_ManagerDB, MountJournalEnhancedSettings
+
+#Libraries
+Libs\LibStub-1.0\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml
+Libs\AceAddon-3.0\AceAddon-3.0.xml
+Libs\AceEvent-3.0\AceEvent-3.0.xml
+Libs\AceDB-3.0\AceDB-3.0.xml
+Libs\AceGUI-3.0\AceGUI-3.0.xml
+Libs\AceConfig-3.0\AceConfig-3.0.xml
+Libs\AceDBOptions-3.0\AceDBOptions-3.0.xml
+Libs\AceLocale-3.0\AceLocale-3.0.xml
+Libs\AceHook-3.0\AceHook-3.0.xml
+Libs\LibDualSpec-1.0\LibDualSpec-1.0.lua
+Libs\MSA-DropDownMenu-1.0\MSA-DropDownMenu-1.0.xml
+
+#Localization
+Localization\localization-enUS.lua
+Localization\localization-ruRU.lua
+
+#Core Files
+GoGoMount_Manager.lua
+
+#MountJournal
+MountJournal\Filter.lua
+MountJournal\MountJournal.lua
+MountJournal\Dropdown.lua

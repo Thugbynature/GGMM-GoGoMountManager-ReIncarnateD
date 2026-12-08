@@ -1,0 +1,10 @@
+## Interface: 120105, 50504, 40402, 30405, 20506, 16001, 11509
+## Title: MSA-DropDownMenu-1.0
+## Notes: DropDown menu for non-Blizzard addons
+## Version: 1.0.23
+## Author: Kaliel (Marouan Sabbagh)
+## Category: Library
+## X-Category: Library
+
+LibStub\LibStub.lua
+MSA-DropDownMenu-1.0\MSA-DropDownMenu-1.0.xml
