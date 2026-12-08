@@ -13,12 +13,9 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set Release Name
-        run: echo "GoGoMount-Manager-ReIncarnateD-${{ github.ref_name }}.zip" > RELEASE_CHANGELOG.txt
-
       - name: Run BigWigsMods Packager
         uses: BigWigsMods/packager@v2
         with:
-          args: -c RELEASE_CHANGELOG.txt -m markdown
+          args: -n "GoGoMount-Manager-ReIncarnateD-{project-version}:GoGoMount-Manager-ReIncarnateD-{project-version}.zip"
         env:
           CF_API_KEY: ${{ secrets.CF_API_KEY }}
