@@ -1,6 +1,11 @@
 package-as: GoGoMount_Manager
 
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
 ignore:
   - .github
   - .gitignore
   - README.md
+  - Source_Art
