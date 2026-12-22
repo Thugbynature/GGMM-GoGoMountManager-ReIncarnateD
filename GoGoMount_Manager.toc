@@ -1,6 +1,6 @@
 ## Interface: 120107
 ## Title: |cffffd700[T.H.U.G.]|r |cff00ccff[GGMM] GoGoMount Manager|r |cffff9900Re:IncarnateD|r
-## Version: 2026.12.08
+## Version: 2026.12.23
 ## Notes: Companion plugin for GoGoMount — integrates Preferred/Excluded checkboxes, zone rules, profiles, and extra filters directly into the Mount Journal.
 ## Notes-ruRU: Плагин для GoGoMount — добавляет галочки избранных/исключённых маунтов, зональные правила, профили и фильтры прямо в Журнал транспорта.
 ## Author: The Notorious T.H.U.G. [R:ID] (Original: SLOKnightfall)
